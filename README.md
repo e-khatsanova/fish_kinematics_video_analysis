@@ -42,11 +42,11 @@ The pipeline produces:
 
 - fish position coordinates for each video frame;
 - coordinates of characteristic body landmarks;
-![характерные точки](data\for_readme\image-1.png)
+![характерные точки](data/for_readme/image-1.png)
 - an approximated swimming trajectory;
-![аппроксимированная траектория](data\for_readme\image.png)
+![аппроксимированная траектория](data/for_readme/image.png)
 - normalized lateral displacements of the head, joint, and tail;
-![относительные перемещения](data\for_readme\image-2.png)
+![относительные перемещения](data/for_readme/image-2.png)
 - swimming velocity;
 - acceleration;
 - tail-beat frequency.
